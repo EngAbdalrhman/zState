@@ -10,7 +10,9 @@ export default function Index() {
         alignItems: "center",
       }}
     >
-      <Text>Edit app/index.tsx to edit this screen.</Text>
+      <Text className="font-bold text-2xl">
+        Edit app/index.tsx to edit this screen.
+      </Text>
       <Link href="/sign-in">Sign In</Link>
       <Link href="/profile">Profile</Link>
       <Link href="/explore">explore</Link>
